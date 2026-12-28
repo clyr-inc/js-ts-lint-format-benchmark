@@ -1,0 +1,219 @@
+{
+  "environment": {
+    "node": "v22.24.0",
+    "arch": "arm64",
+    "platform": "linux",
+    "cpus": 11,
+    "versions": {
+      "eslint": "10.17.0",
+      "typescriptEslint": "8.77.0",
+      "prettier": "3.10.3",
+      "biome": "2.6.12",
+      "oxlint": "1.99.0",
+      "oxfmt": "0.84.0",
+      "typescript": "6.0.3"
+    }
+  },
+  "codebase": {
+    "files": 601,
+    "lines": 31103
+  },
+  "benchmarks": [
+    {
+      "label": "ESLint (standard)",
+      "warmupMs": 5710.5,
+      "medianMs": 5318.2,
+      "minMs": 4972.6,
+      "maxMs": 5465.7,
+      "samples": [
+        5368.5,
+        5318.2,
+        5465.7,
+        5255.2,
+        4972.6
+      ]
+    },
+    {
+      "label": "Prettier (check)",
+      "warmupMs": 2097.3,
+      "medianMs": 2014.9,
+      "minMs": 1943.9,
+      "maxMs": 2090,
+      "samples": [
+        2014.9,
+        1943.9,
+        1990.4,
+        2090,
+        2086.4
+      ]
+    },
+    {
+      "label": "ESLint (std) + Prettier (combined)",
+      "warmupMs": 7302.9,
+      "medianMs": 7526.4,
+      "minMs": 7446.1,
+      "maxMs": 7550.1,
+      "samples": [
+        7526.4,
+        7547.5,
+        7446.1,
+        7550.1,
+        7484.5
+      ]
+    },
+    {
+      "label": "Biome (standard: lint+format)",
+      "warmupMs": 152.1,
+      "medianMs": 148,
+      "minMs": 145.1,
+      "maxMs": 149.7,
+      "samples": [
+        149.3,
+        145.1,
+        145.3,
+        149.7,
+        148
+      ]
+    },
+    {
+      "label": "Oxlint (standard)",
+      "warmupMs": 99.4,
+      "medianMs": 96.3,
+      "minMs": 95.7,
+      "maxMs": 98.3,
+      "samples": [
+        96.6,
+        96.3,
+        95.8,
+        95.7,
+        98.3
+      ]
+    },
+    {
+      "label": "Oxfmt (check)",
+      "warmupMs": 151.4,
+      "medianMs": 152.4,
+      "minMs": 138,
+      "maxMs": 156.2,
+      "samples": [
+        152.4,
+        155.7,
+        138,
+        148.9,
+        156.2
+      ]
+    },
+    {
+      "label": "Oxlint (std) + Oxfmt (combined)",
+      "warmupMs": 245.7,
+      "medianMs": 247.5,
+      "minMs": 237.8,
+      "maxMs": 256.6,
+      "samples": [
+        256.6,
+        242.7,
+        254.3,
+        237.8,
+        247.5
+      ]
+    },
+    {
+      "label": "ESLint (type-checked)",
+      "warmupMs": 9228.2,
+      "medianMs": 9036.7,
+      "minMs": 8749.5,
+      "maxMs": 9183.9,
+      "samples": [
+        8749.5,
+        9132.4,
+        9024.4,
+        9036.7,
+        9183.9
+      ]
+    },
+    {
+      "label": "ESLint (type-checked) + Prettier",
+      "warmupMs": 11056.3,
+      "medianMs": 11744.3,
+      "minMs": 10882.3,
+      "maxMs": 12036.5,
+      "samples": [
+        10882.3,
+        10974.9,
+        11927.6,
+        12036.5,
+        11744.3
+      ]
+    },
+    {
+      "label": "Biome (types domain: lint+format)",
+      "warmupMs": 191.5,
+      "medianMs": 182.5,
+      "minMs": 180.1,
+      "maxMs": 190,
+      "samples": [
+        180.1,
+        180.8,
+        190,
+        185.2,
+        182.5
+      ]
+    },
+    {
+      "label": "Oxlint (type-aware)",
+      "warmupMs": 226.1,
+      "medianMs": 223,
+      "minMs": 218.6,
+      "maxMs": 227.6,
+      "samples": [
+        218.6,
+        227.6,
+        222.5,
+        226.7,
+        223
+      ]
+    },
+    {
+      "label": "Oxlint (type-aware) + Oxfmt",
+      "warmupMs": 365.8,
+      "medianMs": 367.3,
+      "minMs": 365.8,
+      "maxMs": 379.4,
+      "samples": [
+        379.4,
+        367.1,
+        371.9,
+        367.3,
+        365.8
+      ]
+    },
+    {
+      "label": "tsc --noEmit (reference)",
+      "warmupMs": 2611.3,
+      "medianMs": 2573,
+      "minMs": 2552.1,
+      "maxMs": 2619.6,
+      "samples": [
+        2552.1,
+        2573,
+        2619.6,
+        2593.2,
+        2554.5
+      ]
+    },
+    {
+      "label": "ESLint (std, --cache warm)",
+      "warmupMs": 5617.2,
+      "medianMs": 916.3,
+      "minMs": 898.7,
+      "maxMs": 929.7,
+      "samples": [
+        916.3,
+        929.7,
+        917.8,
+        898.7,
+        901.4
+      ]
+    }
+  ]
+}
